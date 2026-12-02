@@ -1,0 +1,878 @@
+[
+  {
+    "id": 1,
+    "path": "test/fixtures/sample-01.svg",
+    "packed": 2217604,
+    "spec": {
+      "bg": "plain",
+      "clothing": "solid",
+      "eyes": "round-yellow",
+      "hat": "none",
+      "hair": "none",
+      "mouth": "smile",
+      "accessory": "none",
+      "collar": "none",
+      "prop": "none",
+      "glasses": "none"
+    },
+    "tier": "legendary",
+    "score": 5.521,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Solid"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Round"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Yellow"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "None"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "None"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "None"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Legendary"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "path": "test/fixtures/sample-02.svg",
+    "packed": 84874475,
+    "spec": {
+      "bg": "plain",
+      "clothing": "striped",
+      "eyes": "round-yellow",
+      "hat": "cap",
+      "hair": "none",
+      "mouth": "smile",
+      "accessory": "none",
+      "collar": "bandana",
+      "prop": "none",
+      "glasses": "none"
+    },
+    "tier": "common",
+    "score": 4.428,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Striped"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Round"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Yellow"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Cap"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Bandana"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "None"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Common"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "path": "test/fixtures/sample-03.svg",
+    "packed": 187106325,
+    "spec": {
+      "bg": "plain",
+      "clothing": "pocket",
+      "eyes": "wink-yellow",
+      "hat": "beanie",
+      "hair": "none",
+      "mouth": "cat",
+      "accessory": "none",
+      "collar": "pink",
+      "prop": "none",
+      "glasses": "none"
+    },
+    "tier": "common",
+    "score": 5.077,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Pocket Tee"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wink"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Yellow"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Cat"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Pink Collar"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "None"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Common"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "path": "test/fixtures/sample-04.svg",
+    "packed": 592918737,
+    "spec": {
+      "bg": "plain",
+      "clothing": "hoodie",
+      "eyes": "round-blue",
+      "hat": "beanie",
+      "hair": "none",
+      "mouth": "smirk",
+      "accessory": "none",
+      "collar": "pink",
+      "prop": "none",
+      "glasses": "round"
+    },
+    "tier": "rare",
+    "score": 7.179,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Hoodie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Round"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Blue"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Pink Collar"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "Round Glasses"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Rare"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "path": "test/fixtures/sample-05.svg",
+    "packed": 841287477,
+    "spec": {
+      "bg": "plain",
+      "clothing": "sweater",
+      "eyes": "round-gold",
+      "hat": "beanie",
+      "hair": "none",
+      "mouth": "tongue",
+      "accessory": "tail",
+      "collar": "bell",
+      "prop": "none",
+      "glasses": "none"
+    },
+    "tier": "rare",
+    "score": 7.393,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Sweater"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Round"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Gold"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Beanie"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Tongue"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Tail"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Bell Collar"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "None"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Rare"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "path": "test/fixtures/sample-06.svg",
+    "packed": 84877628,
+    "spec": {
+      "bg": "plain",
+      "clothing": "striped",
+      "eyes": "round-yellow",
+      "hat": "cap",
+      "hair": "none",
+      "mouth": "smile",
+      "accessory": "dual",
+      "collar": "bandana",
+      "prop": "none",
+      "glasses": "none"
+    },
+    "tier": "epic",
+    "score": 6.771,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Striped"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Round"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Yellow"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Cap"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Peace Sign + Tail"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Bandana"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "None"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Epic"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "path": "test/fixtures/sample-07.svg",
+    "packed": 959784882,
+    "spec": {
+      "bg": "plain",
+      "clothing": "tank",
+      "eyes": "almond-white",
+      "hat": "headband",
+      "hair": "side",
+      "mouth": "smile",
+      "accessory": "none",
+      "collar": "bandana",
+      "prop": "none",
+      "glasses": "shades"
+    },
+    "tier": "rare",
+    "score": 7.878,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Tank Top"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Almond"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "White"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Headband"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Side"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Bandana"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "Shades"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Rare"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "path": "test/fixtures/sample-08.svg",
+    "packed": 492135729,
+    "spec": {
+      "bg": "plain",
+      "clothing": "bowtie",
+      "eyes": "wide-gold",
+      "hat": "tophat",
+      "hair": "none",
+      "mouth": "surprised",
+      "accessory": "none",
+      "collar": "gold",
+      "prop": "none",
+      "glasses": "round-neg"
+    },
+    "tier": "legendary",
+    "score": 9.547,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Bow Tie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wide"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Gold"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Top Hat"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Surprised"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Gold Chain"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "Negative Round Glasses"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Legendary"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "path": "test/fixtures/sample-09.svg",
+    "packed": 1322108289,
+    "spec": {
+      "bg": "frame",
+      "clothing": "jacket",
+      "eyes": "round-red",
+      "hat": "fedora",
+      "hair": "none",
+      "mouth": "smirk",
+      "accessory": "tail",
+      "collar": "gold",
+      "prop": "pipe",
+      "glasses": "3d"
+    },
+    "tier": "legendary",
+    "score": 11.71,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Jacket"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Round"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Red"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Fedora"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smirk"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Tail"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Gold Chain"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "Pipe"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "3D Glasses"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Legendary"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "path": "test/fixtures/sample-10.svg",
+    "packed": 1777863944,
+    "spec": {
+      "bg": "frame",
+      "clothing": "scarf",
+      "eyes": "almond-purple",
+      "hat": "crown",
+      "hair": "curly",
+      "mouth": "fangs",
+      "accessory": "dual",
+      "collar": "gold",
+      "prop": "pipe",
+      "glasses": "shades-neg"
+    },
+    "tier": "legendary",
+    "score": 14.987,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Scarf"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Almond"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Purple"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Crown"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "Curly"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Fangs"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "Peace Sign + Tail"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Gold Chain"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "Pipe"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "Negative Shades"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "Legendary"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "path": "test/fixtures/sample-11.svg",
+    "packed": 268329600,
+    "spec": {
+      "bg": "plain",
+      "clothing": "tie",
+      "eyes": "wink-yellow",
+      "hat": "none",
+      "hair": "none",
+      "mouth": "smile",
+      "accessory": "none",
+      "collar": "none",
+      "prop": "none",
+      "glasses": "none"
+    },
+    "tier": "common",
+    "score": 5.838,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Tie"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wink"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Yellow"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "None"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "None"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "None"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Common"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "path": "test/fixtures/sample-12.svg",
+    "packed": 559440350,
+    "spec": {
+      "bg": "plain",
+      "clothing": "open",
+      "eyes": "wide-pink",
+      "hat": "cap",
+      "hair": "none",
+      "mouth": "smile",
+      "accessory": "none",
+      "collar": "spiked",
+      "prop": "none",
+      "glasses": "none"
+    },
+    "tier": "common",
+    "score": 5.749,
+    "attributes": [
+      {
+        "trait_type": "Background",
+        "value": "Plain"
+      },
+      {
+        "trait_type": "Clothing",
+        "value": "Open Shirt"
+      },
+      {
+        "trait_type": "Eyes",
+        "value": "Wide"
+      },
+      {
+        "trait_type": "Eye Color",
+        "value": "Pink"
+      },
+      {
+        "trait_type": "Headwear",
+        "value": "Cap"
+      },
+      {
+        "trait_type": "Hair",
+        "value": "None"
+      },
+      {
+        "trait_type": "Mouth",
+        "value": "Smile"
+      },
+      {
+        "trait_type": "Accessory",
+        "value": "None"
+      },
+      {
+        "trait_type": "Collar",
+        "value": "Spiked Collar"
+      },
+      {
+        "trait_type": "Prop",
+        "value": "None"
+      },
+      {
+        "trait_type": "Glasses",
+        "value": "None"
+      },
+      {
+        "trait_type": "Rarity",
+        "value": "Common"
+      },
+      {
+        "trait_type": "Sparkle",
+        "value": "None"
+      }
+    ]
+  }
+]

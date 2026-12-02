@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 40 40" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="p1" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#33ff66"/>
+      <rect y="0.9" width="1" height="0.1" fill="#27c64f"/>
+    </pattern>
+    <pattern id="p2" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#1fa841"/>
+      <rect y="0.9" width="1" height="0.1" fill="#188332"/>
+    </pattern>
+    <pattern id="p4" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#29d253"/>
+      <rect y="0.9" width="1" height="0.1" fill="#1fa340"/>
+    </pattern>
+    <pattern id="p5" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#24bc4a"/>
+      <rect y="0.9" width="1" height="0.1" fill="#1c9239"/>
+    </pattern>
+    <pattern id="p6" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#0e491c"/>
+      <rect y="0.9" width="1" height="0.1" fill="#0a3815"/>
+    </pattern>
+    <pattern id="p7" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#00c230"/>
+      <rect y="0.9" width="1" height="0.1" fill="#009725"/>
+    </pattern>
+    <pattern id="p9" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#0ba532"/>
+      <rect y="0.9" width="1" height="0.1" fill="#088027"/>
+    </pattern>
+    <pattern id="p10" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#2ff160"/>
+      <rect y="0.9" width="1" height="0.1" fill="#24bb4a"/>
+    </pattern>
+    <pattern id="p11" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#08090b"/>
+    </pattern>
+    <pattern id="p13" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#fcffff"/>
+      <rect y="0.9" width="1" height="0.1" fill="#c4c6c6"/>
+    </pattern>
+    <pattern id="p14" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#ffc82e"/>
+      <rect y="0.9" width="1" height="0.1" fill="#c69c23"/>
+    </pattern>
+    <pattern id="p16" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#ff3355"/>
+      <rect y="0.9" width="1" height="0.1" fill="#c62742"/>
+    </pattern>
+    <pattern id="p17" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#cc2244"/>
+      <rect y="0.9" width="1" height="0.1" fill="#9f1a35"/>
+    </pattern>
+    <pattern id="p19" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#d3d4d6"/>
+      <rect y="0.9" width="1" height="0.1" fill="#a4a5a6"/>
+    </pattern>
+    <pattern id="p23" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#33ffea"/>
+      <rect y="0.9" width="1" height="0.1" fill="#27c6b6"/>
+    </pattern>
+    <pattern id="p28" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#119232"/>
+      <rect y="0.9" width="1" height="0.1" fill="#0d7127"/>
+    </pattern>
+    <pattern id="p29" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#15802f"/>
+      <rect y="0.9" width="1" height="0.1" fill="#106324"/>
+    </pattern>
+    <pattern id="p33" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#f5d431"/>
+      <rect y="0.9" width="1" height="0.1" fill="#bfa526"/>
+    </pattern>
+    <pattern id="p34" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#fbd60c"/>
+      <rect y="0.9" width="1" height="0.1" fill="#c3a609"/>
+    </pattern>
+    <pattern id="p35" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#fffbff"/>
+      <rect y="0.9" width="1" height="0.1" fill="#c6c3c6"/>
+    </pattern>
+  </defs>
+  <rect width="40" height="40" fill="#000000"/>
+  <rect x="16" y="4" width="2" height="1" fill="url(#p9)"/>
+  <rect x="18" y="4" width="2" height="1" fill="url(#p6)"/>
+  <rect x="20" y="4" width="4" height="1" fill="url(#p9)"/>
+  <rect x="2" y="5" width="1" height="3" fill="url(#p13)"/>
+  <rect x="13" y="5" width="3" height="1" fill="url(#p9)"/>
+  <rect x="16" y="5" width="1" height="1" fill="url(#p28)"/>
+  <rect x="17" y="5" width="1" height="1" fill="url(#p6)"/>
+  <rect x="18" y="5" width="4" height="1" fill="url(#p28)"/>
+  <rect x="22" y="5" width="2" height="7" fill="url(#p9)"/>
+  <rect x="24" y="5" width="1" height="1" fill="url(#p6)"/>
+  <rect x="25" y="5" width="1" height="1" fill="url(#p9)"/>
+  <rect x="36" y="5" width="1" height="3" fill="url(#p14)"/>
+  <rect x="1" y="6" width="1" height="1" fill="url(#p13)"/>
+  <rect x="3" y="6" width="1" height="1" fill="url(#p13)"/>
+  <rect x="12" y="6" width="2" height="4" fill="url(#p9)"/>
+  <rect x="14" y="6" width="2" height="1" fill="url(#p29)"/>
+  <rect x="16" y="6" width="1" height="1" fill="url(#p6)"/>
+  <rect x="17" y="6" width="4" height="1" fill="url(#p28)"/>
+  <rect x="21" y="6" width="1" height="7" fill="url(#p9)"/>
+  <rect x="24" y="6" width="1" height="6" fill="url(#p9)"/>
+  <rect x="25" y="6" width="1" height="1" fill="url(#p6)"/>
+  <rect x="26" y="6" width="1" height="1" fill="url(#p7)"/>
+  <rect x="35" y="6" width="1" height="1" fill="url(#p14)"/>
+  <rect x="37" y="6" width="1" height="1" fill="url(#p14)"/>
+  <rect x="11" y="7" width="1" height="4" fill="url(#p9)"/>
+  <rect x="14" y="7" width="1" height="2" fill="url(#p9)"/>
+  <rect x="15" y="7" width="1" height="1" fill="url(#p6)"/>
+  <rect x="16" y="7" width="5" height="2" fill="url(#p9)"/>
+  <rect x="25" y="7" width="1" height="5" fill="url(#p9)"/>
+  <rect x="26" y="7" width="1" height="1" fill="url(#p6)"/>
+  <rect x="27" y="7" width="1" height="1" fill="url(#p9)"/>
+  <rect x="10" y="8" width="1" height="3" fill="url(#p9)"/>
+  <rect x="15" y="8" width="1" height="1" fill="url(#p9)"/>
+  <rect x="26" y="8" width="1" height="1" fill="url(#p9)"/>
+  <rect x="27" y="8" width="1" height="2" fill="url(#p6)"/>
+  <rect x="28" y="8" width="1" height="1" fill="url(#p9)"/>
+  <rect x="14" y="9" width="1" height="5" fill="url(#p6)"/>
+  <rect x="15" y="9" width="1" height="1" fill="url(#p29)"/>
+  <rect x="16" y="9" width="5" height="1" fill="url(#p28)"/>
+  <rect x="26" y="9" width="1" height="4" fill="url(#p7)"/>
+  <rect x="28" y="9" width="1" height="1" fill="url(#p7)"/>
+  <rect x="12" y="10" width="1" height="3" fill="url(#p29)"/>
+  <rect x="13" y="10" width="1" height="3" fill="url(#p9)"/>
+  <rect x="15" y="10" width="5" height="2" fill="url(#p28)"/>
+  <rect x="20" y="10" width="1" height="3" fill="url(#p9)"/>
+  <rect x="27" y="10" width="1" height="3" fill="url(#p7)"/>
+  <rect x="28" y="10" width="1" height="4" fill="url(#p6)"/>
+  <rect x="29" y="10" width="1" height="3" fill="url(#p7)"/>
+  <rect x="10" y="11" width="2" height="1" fill="url(#p28)"/>
+  <rect x="10" y="12" width="2" height="1" fill="url(#p29)"/>
+  <rect x="15" y="12" width="4" height="1" fill="url(#p28)"/>
+  <rect x="19" y="12" width="1" height="1" fill="url(#p9)"/>
+  <rect x="22" y="12" width="1" height="1" fill="url(#p9)"/>
+  <rect x="23" y="12" width="3" height="1" fill="url(#p7)"/>
+  <rect x="3" y="13" width="1" height="3" fill="url(#p10)"/>
+  <rect x="10" y="13" width="4" height="1" fill="url(#p6)"/>
+  <rect x="15" y="13" width="13" height="1" fill="url(#p6)"/>
+  <rect x="29" y="13" width="8" height="1" fill="url(#p6)"/>
+  <rect x="2" y="14" width="1" height="1" fill="url(#p10)"/>
+  <rect x="4" y="14" width="1" height="1" fill="url(#p10)"/>
+  <rect x="10" y="15" width="20" height="1" fill="url(#p1)"/>
+  <rect x="35" y="15" width="1" height="3" fill="url(#p23)"/>
+  <rect x="10" y="16" width="3" height="1" fill="url(#p1)"/>
+  <rect x="13" y="16" width="2" height="1" fill="url(#p33)"/>
+  <rect x="15" y="16" width="10" height="1" fill="url(#p1)"/>
+  <rect x="25" y="16" width="2" height="1" fill="url(#p34)"/>
+  <rect x="27" y="16" width="3" height="1" fill="url(#p1)"/>
+  <rect x="34" y="16" width="1" height="1" fill="url(#p23)"/>
+  <rect x="36" y="16" width="1" height="1" fill="url(#p23)"/>
+  <rect x="10" y="17" width="2" height="1" fill="url(#p1)"/>
+  <rect x="12" y="17" width="1" height="1" fill="url(#p33)"/>
+  <rect x="13" y="17" width="1" height="5" fill="url(#p11)"/>
+  <rect x="14" y="17" width="1" height="2" fill="url(#p13)"/>
+  <rect x="15" y="17" width="1" height="1" fill="url(#p33)"/>
+  <rect x="16" y="17" width="8" height="1" fill="url(#p1)"/>
+  <rect x="24" y="17" width="1" height="1" fill="url(#p34)"/>
+  <rect x="25" y="17" width="1" height="5" fill="url(#p11)"/>
+  <rect x="26" y="17" width="1" height="2" fill="url(#p35)"/>
+  <rect x="27" y="17" width="1" height="1" fill="url(#p34)"/>
+  <rect x="28" y="17" width="2" height="1" fill="url(#p1)"/>
+  <rect x="6" y="18" width="5" height="1" fill="url(#p1)"/>
+  <rect x="11" y="18" width="1" height="3" fill="url(#p33)"/>
+  <rect x="12" y="18" width="1" height="3" fill="url(#p11)"/>
+  <rect x="15" y="18" width="1" height="1" fill="url(#p13)"/>
+  <rect x="16" y="18" width="1" height="3" fill="url(#p33)"/>
+  <rect x="17" y="18" width="6" height="3" fill="url(#p1)"/>
+  <rect x="23" y="18" width="1" height="3" fill="url(#p34)"/>
+  <rect x="24" y="18" width="1" height="3" fill="url(#p11)"/>
+  <rect x="27" y="18" width="1" height="1" fill="url(#p35)"/>
+  <rect x="28" y="18" width="1" height="3" fill="url(#p34)"/>
+  <rect x="29" y="18" width="5" height="1" fill="url(#p1)"/>
+  <rect x="3" y="19" width="2" height="6" fill="url(#p1)"/>
+  <rect x="5" y="19" width="1" height="1" fill="url(#p10)"/>
+  <rect x="6" y="19" width="4" height="1" fill="url(#p2)"/>
+  <rect x="10" y="19" width="1" height="3" fill="url(#p1)"/>
+  <rect x="14" y="19" width="2" height="1" fill="url(#p19)"/>
+  <rect x="26" y="19" width="2" height="1" fill="url(#p19)"/>
+  <rect x="29" y="19" width="3" height="4" fill="url(#p1)"/>
+  <rect x="32" y="19" width="2" height="1" fill="url(#p2)"/>
+  <rect x="2" y="20" width="1" height="1" fill="url(#p1)"/>
+  <rect x="5" y="20" width="2" height="1" fill="url(#p1)"/>
+  <rect x="8" y="20" width="2" height="2" fill="url(#p1)"/>
+  <rect x="14" y="20" width="2" height="1" fill="url(#p11)"/>
+  <rect x="26" y="20" width="2" height="1" fill="url(#p11)"/>
+  <rect x="1" y="21" width="1" height="3" fill="url(#p23)"/>
+  <rect x="2" y="21" width="1" height="3" fill="url(#p2)"/>
+  <rect x="5" y="21" width="1" height="2" fill="url(#p1)"/>
+  <rect x="6" y="21" width="1" height="1" fill="url(#p10)"/>
+  <rect x="11" y="21" width="1" height="4" fill="url(#p1)"/>
+  <rect x="12" y="21" width="1" height="1" fill="url(#p33)"/>
+  <rect x="14" y="21" width="1" height="1" fill="url(#p11)"/>
+  <rect x="15" y="21" width="1" height="1" fill="url(#p33)"/>
+  <rect x="16" y="21" width="2" height="5" fill="url(#p1)"/>
+  <rect x="18" y="21" width="4" height="1" fill="url(#p11)"/>
+  <rect x="22" y="21" width="2" height="5" fill="url(#p1)"/>
+  <rect x="24" y="21" width="1" height="1" fill="url(#p34)"/>
+  <rect x="26" y="21" width="1" height="1" fill="url(#p11)"/>
+  <rect x="27" y="21" width="1" height="1" fill="url(#p34)"/>
+  <rect x="28" y="21" width="1" height="4" fill="url(#p1)"/>
+  <rect x="0" y="22" width="1" height="1" fill="url(#p23)"/>
+  <rect x="6" y="22" width="5" height="1" fill="url(#p2)"/>
+  <rect x="12" y="22" width="1" height="3" fill="url(#p1)"/>
+  <rect x="13" y="22" width="2" height="1" fill="url(#p33)"/>
+  <rect x="15" y="22" width="1" height="5" fill="url(#p1)"/>
+  <rect x="18" y="22" width="1" height="4" fill="url(#p1)"/>
+  <rect x="19" y="22" width="2" height="1" fill="url(#p11)"/>
+  <rect x="21" y="22" width="1" height="4" fill="url(#p1)"/>
+  <rect x="24" y="22" width="1" height="5" fill="url(#p1)"/>
+  <rect x="25" y="22" width="2" height="1" fill="url(#p34)"/>
+  <rect x="27" y="22" width="1" height="4" fill="url(#p1)"/>
+  <rect x="32" y="22" width="2" height="1" fill="url(#p2)"/>
+  <rect x="8" y="23" width="3" height="1" fill="url(#p1)"/>
+  <rect x="13" y="23" width="2" height="3" fill="url(#p1)"/>
+  <rect x="19" y="23" width="2" height="3" fill="url(#p1)"/>
+  <rect x="25" y="23" width="2" height="3" fill="url(#p1)"/>
+  <rect x="29" y="23" width="2" height="1" fill="url(#p1)"/>
+  <rect x="31" y="23" width="1" height="1" fill="url(#p2)"/>
+  <rect x="37" y="23" width="1" height="3" fill="url(#p13)"/>
+  <rect x="2" y="24" width="1" height="2" fill="url(#p1)"/>
+  <rect x="9" y="24" width="2" height="1" fill="url(#p2)"/>
+  <rect x="29" y="24" width="1" height="1" fill="url(#p2)"/>
+  <rect x="36" y="24" width="1" height="1" fill="url(#p13)"/>
+  <rect x="38" y="24" width="1" height="1" fill="url(#p13)"/>
+  <rect x="3" y="25" width="1" height="3" fill="url(#p1)"/>
+  <rect x="4" y="25" width="1" height="1" fill="url(#p10)"/>
+  <rect x="11" y="25" width="2" height="1" fill="url(#p2)"/>
+  <rect x="28" y="25" width="1" height="1" fill="url(#p2)"/>
+  <rect x="30" y="25" width="3" height="1" fill="url(#p2)"/>
+  <rect x="2" y="26" width="1" height="2" fill="url(#p2)"/>
+  <rect x="4" y="26" width="1" height="3" fill="url(#p1)"/>
+  <rect x="13" y="26" width="2" height="1" fill="url(#p2)"/>
+  <rect x="16" y="26" width="1" height="2" fill="url(#p16)"/>
+  <rect x="17" y="26" width="1" height="1" fill="url(#p17)"/>
+  <rect x="18" y="26" width="1" height="2" fill="url(#p16)"/>
+  <rect x="19" y="26" width="1" height="1" fill="url(#p17)"/>
+  <rect x="20" y="26" width="1" height="2" fill="url(#p16)"/>
+  <rect x="21" y="26" width="1" height="1" fill="url(#p17)"/>
+  <rect x="22" y="26" width="1" height="2" fill="url(#p16)"/>
+  <rect x="23" y="26" width="1" height="1" fill="url(#p17)"/>
+  <rect x="25" y="26" width="1" height="3" fill="url(#p16)"/>
+  <rect x="26" y="26" width="2" height="1" fill="url(#p2)"/>
+  <rect x="15" y="27" width="1" height="5" fill="url(#p2)"/>
+  <rect x="17" y="27" width="1" height="1" fill="url(#p16)"/>
+  <rect x="19" y="27" width="1" height="1" fill="url(#p16)"/>
+  <rect x="21" y="27" width="1" height="1" fill="url(#p16)"/>
+  <rect x="23" y="27" width="2" height="1" fill="url(#p16)"/>
+  <rect x="26" y="27" width="1" height="3" fill="url(#p16)"/>
+  <rect x="3" y="28" width="1" height="1" fill="url(#p2)"/>
+  <rect x="5" y="28" width="1" height="3" fill="url(#p1)"/>
+  <rect x="16" y="28" width="9" height="2" fill="url(#p1)"/>
+  <rect x="27" y="28" width="1" height="3" fill="url(#p16)"/>
+  <rect x="4" y="29" width="1" height="1" fill="url(#p2)"/>
+  <rect x="6" y="29" width="1" height="1" fill="url(#p10)"/>
+  <rect x="6" y="30" width="2" height="1" fill="url(#p1)"/>
+  <rect x="16" y="30" width="9" height="2" fill="url(#p4)"/>
+  <rect x="26" y="30" width="1" height="1" fill="url(#p17)"/>
+  <rect x="6" y="31" width="1" height="1" fill="url(#p2)"/>
+  <rect x="7" y="31" width="2" height="1" fill="url(#p1)"/>
+  <rect x="7" y="32" width="1" height="1" fill="url(#p2)"/>
+  <rect x="8" y="32" width="2" height="2" fill="url(#p1)"/>
+  <rect x="14" y="32" width="1" height="5" fill="url(#p2)"/>
+  <rect x="15" y="32" width="11" height="2" fill="url(#p1)"/>
+  <rect x="30" y="32" width="1" height="2" fill="url(#p1)"/>
+  <rect x="32" y="32" width="1" height="4" fill="url(#p1)"/>
+  <rect x="36" y="32" width="1" height="3" fill="url(#p13)"/>
+  <rect x="2" y="33" width="1" height="3" fill="url(#p14)"/>
+  <rect x="10" y="33" width="1" height="3" fill="url(#p1)"/>
+  <rect x="35" y="33" width="1" height="1" fill="url(#p13)"/>
+  <rect x="37" y="33" width="1" height="1" fill="url(#p13)"/>
+  <rect x="1" y="34" width="1" height="1" fill="url(#p14)"/>
+  <rect x="3" y="34" width="1" height="1" fill="url(#p14)"/>
+  <rect x="8" y="34" width="1" height="1" fill="url(#p2)"/>
+  <rect x="9" y="34" width="1" height="2" fill="url(#p1)"/>
+  <rect x="11" y="34" width="1" height="1" fill="url(#p10)"/>
+  <rect x="15" y="34" width="11" height="2" fill="url(#p4)"/>
+  <rect x="30" y="34" width="1" height="1" fill="url(#p4)"/>
+  <rect x="31" y="34" width="1" height="1" fill="url(#p1)"/>
+  <rect x="11" y="35" width="1" height="5" fill="url(#p1)"/>
+  <rect x="29" y="35" width="2" height="3" fill="url(#p1)"/>
+  <rect x="31" y="35" width="1" height="1" fill="url(#p4)"/>
+  <rect x="33" y="35" width="1" height="4" fill="url(#p1)"/>
+  <rect x="10" y="36" width="1" height="2" fill="url(#p2)"/>
+  <rect x="12" y="36" width="1" height="4" fill="url(#p1)"/>
+  <rect x="15" y="36" width="11" height="1" fill="url(#p1)"/>
+  <rect x="31" y="36" width="1" height="1" fill="url(#p1)"/>
+  <rect x="32" y="36" width="1" height="4" fill="url(#p4)"/>
+  <rect x="13" y="37" width="1" height="3" fill="url(#p2)"/>
+  <rect x="14" y="37" width="1" height="1" fill="url(#p1)"/>
+  <rect x="15" y="37" width="1" height="1" fill="url(#p4)"/>
+  <rect x="16" y="37" width="11" height="1" fill="url(#p1)"/>
+  <rect x="31" y="37" width="1" height="3" fill="url(#p4)"/>
+  <rect x="10" y="38" width="1" height="2" fill="url(#p1)"/>
+  <rect x="14" y="38" width="1" height="2" fill="url(#p4)"/>
+  <rect x="15" y="38" width="1" height="1" fill="url(#p1)"/>
+  <rect x="16" y="38" width="1" height="2" fill="url(#p2)"/>
+  <rect x="17" y="38" width="2" height="1" fill="url(#p1)"/>
+  <rect x="19" y="38" width="1" height="1" fill="url(#p4)"/>
+  <rect x="20" y="38" width="1" height="1" fill="url(#p1)"/>
+  <rect x="21" y="38" width="1" height="1" fill="url(#p4)"/>
+  <rect x="22" y="38" width="1" height="1" fill="url(#p1)"/>
+  <rect x="23" y="38" width="1" height="2" fill="url(#p2)"/>
+  <rect x="24" y="38" width="1" height="1" fill="url(#p4)"/>
+  <rect x="25" y="38" width="1" height="1" fill="url(#p1)"/>
+  <rect x="26" y="38" width="1" height="1" fill="url(#p4)"/>
+  <rect x="30" y="38" width="1" height="2" fill="url(#p4)"/>
+  <rect x="15" y="39" width="1" height="1" fill="url(#p5)"/>
+  <rect x="17" y="39" width="2" height="1" fill="url(#p4)"/>
+  <rect x="19" y="39" width="2" height="1" fill="url(#p5)"/>
+  <rect x="21" y="39" width="1" height="1" fill="url(#p1)"/>
+  <rect x="22" y="39" width="1" height="1" fill="url(#p4)"/>
+  <rect x="24" y="39" width="1" height="1" fill="url(#p1)"/>
+  <rect x="25" y="39" width="1" height="1" fill="url(#p4)"/>
+  <rect x="26" y="39" width="1" height="1" fill="url(#p1)"/>
+</svg>

@@ -1,0 +1,19 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 80
+via_ir = true
+bytecode_hash = "none"
+cbor_metadata = false
+ffi = false
+fs_permissions = [
+  { access = "read", path = "./script/data" },
+  { access = "read", path = "./test/fixtures" },
+  { access = "read-write", path = "./out" },
+]
+
+[rpc_endpoints]
+sepolia = "${SEPOLIA_RPC_URL}"

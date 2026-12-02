@@ -1,0 +1,230 @@
+{
+  "can": 44,
+  "cell": 10,
+  "layer_bytes": 484,
+  "n_layers": 23,
+  "layers": [
+    "body",
+    "inner-ear",
+    "legs",
+    "nose",
+    "eyes-round",
+    "eyes-sleepy",
+    "eyes-slit",
+    "eyes-sparkle",
+    "eyes-glance",
+    "hat-tophat",
+    "hat-beanie",
+    "hat-cap",
+    "hat-party",
+    "neck-tie",
+    "neck-bowtie",
+    "neck-bell",
+    "fur-spots",
+    "fur-stripes",
+    "fur-streaks",
+    "fur-tuxedo",
+    "shadow-on",
+    "bg-frame",
+    "bg-stars"
+  ],
+  "name_to_idx": {
+    "body": 0,
+    "inner-ear": 1,
+    "legs": 2,
+    "nose": 3,
+    "eyes-round": 4,
+    "eyes-sleepy": 5,
+    "eyes-slit": 6,
+    "eyes-sparkle": 7,
+    "eyes-glance": 8,
+    "hat-tophat": 9,
+    "hat-beanie": 10,
+    "hat-cap": 11,
+    "hat-party": 12,
+    "neck-tie": 13,
+    "neck-bowtie": 14,
+    "neck-bell": 15,
+    "fur-spots": 16,
+    "fur-stripes": 17,
+    "fur-streaks": 18,
+    "fur-tuxedo": 19,
+    "shadow-on": 20,
+    "bg-frame": 21,
+    "bg-stars": 22
+  },
+  "keys": {
+    "eyes": [
+      "eyes-round",
+      "eyes-sleepy",
+      "eyes-slit",
+      "eyes-sparkle",
+      "eyes-glance"
+    ],
+    "hats": [
+      "hat-none",
+      "hat-tophat",
+      "hat-beanie",
+      "hat-cap",
+      "hat-party"
+    ],
+    "necks": [
+      "neck-none",
+      "neck-tie",
+      "neck-bowtie",
+      "neck-bell"
+    ],
+    "furs": [
+      "fur-plain",
+      "fur-spots",
+      "fur-stripes",
+      "fur-streaks",
+      "fur-tuxedo"
+    ],
+    "shadows": [
+      "shadow-off",
+      "shadow-on"
+    ],
+    "bgs": [
+      "bg-plain",
+      "bg-frame",
+      "bg-stars"
+    ]
+  },
+  "labels": {
+    "eyes": [
+      "Anel redondo",
+      "Sonolentos",
+      "Pupila em fenda",
+      "Com brilho",
+      "Olhar de lado"
+    ],
+    "hats": [
+      "Sem chap\u00e9u",
+      "Cartola",
+      "Gorro",
+      "Bon\u00e9",
+      "Chap\u00e9u de festa"
+    ],
+    "necks": [
+      "Sem acess\u00f3rio",
+      "Gravata",
+      "Gravata-borboleta",
+      "Coleira com guizo"
+    ],
+    "furs": [
+      "Pelo liso",
+      "Manchas",
+      "Listras",
+      "Estrias",
+      "Peito smoking"
+    ],
+    "shadows": [
+      "Sem sombra",
+      "Sombra"
+    ],
+    "bgs": [
+      "Fundo liso",
+      "Moldura",
+      "Estrelas"
+    ]
+  },
+  "fixtures": [
+    {
+      "id": 1,
+      "eye": "eyes-round",
+      "hat": "hat-none",
+      "neck": "neck-none",
+      "fur": "fur-plain",
+      "shadow": "shadow-off",
+      "bg": "bg-plain",
+      "packed": 0,
+      "svg": "sample-01.svg",
+      "green_pixels": 451
+    },
+    {
+      "id": 2,
+      "eye": "eyes-sparkle",
+      "hat": "hat-party",
+      "neck": "neck-bowtie",
+      "fur": "fur-spots",
+      "shadow": "shadow-off",
+      "bg": "bg-stars",
+      "packed": 8611,
+      "svg": "sample-02.svg",
+      "green_pixels": 443
+    },
+    {
+      "id": 3,
+      "eye": "eyes-sleepy",
+      "hat": "hat-beanie",
+      "neck": "neck-bell",
+      "fur": "fur-plain",
+      "shadow": "shadow-off",
+      "bg": "bg-plain",
+      "packed": 209,
+      "svg": "sample-03.svg",
+      "green_pixels": 449
+    },
+    {
+      "id": 4,
+      "eye": "eyes-slit",
+      "hat": "hat-tophat",
+      "neck": "neck-tie",
+      "fur": "fur-stripes",
+      "shadow": "shadow-off",
+      "bg": "bg-frame",
+      "packed": 4682,
+      "svg": "sample-04.svg",
+      "green_pixels": 592
+    },
+    {
+      "id": 5,
+      "eye": "eyes-glance",
+      "hat": "hat-cap",
+      "neck": "neck-none",
+      "fur": "fur-streaks",
+      "shadow": "shadow-off",
+      "bg": "bg-plain",
+      "packed": 796,
+      "svg": "sample-05.svg",
+      "green_pixels": 415
+    },
+    {
+      "id": 6,
+      "eye": "eyes-round",
+      "hat": "hat-party",
+      "neck": "neck-tie",
+      "fur": "fur-tuxedo",
+      "shadow": "shadow-off",
+      "bg": "bg-plain",
+      "packed": 1120,
+      "svg": "sample-06.svg",
+      "green_pixels": 358
+    },
+    {
+      "id": 7,
+      "eye": "eyes-sparkle",
+      "hat": "hat-beanie",
+      "neck": "neck-bowtie",
+      "fur": "fur-stripes",
+      "shadow": "shadow-on",
+      "bg": "bg-stars",
+      "packed": 10899,
+      "svg": "sample-07.svg",
+      "green_pixels": 445
+    },
+    {
+      "id": 8,
+      "eye": "eyes-sleepy",
+      "hat": "hat-tophat",
+      "neck": "neck-bell",
+      "fur": "fur-spots",
+      "shadow": "shadow-on",
+      "bg": "bg-plain",
+      "packed": 2505,
+      "svg": "sample-08.svg",
+      "green_pixels": 463
+    }
+  ]
+}

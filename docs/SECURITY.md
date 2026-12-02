@@ -8,9 +8,9 @@ This page lays out what you have to trust, what you don't, and what hasn't been 
 |---|---|
 | Third-party audit | **None.** No external firm or reviewer has audited the contract or the website. |
 | Mainnet | **Not deployed.** |
-| Testnet | Sepolia v8 `0xFA24a9786B8eb966EED6eAf85e88016BfE1952B5`. The source is verified on Sourcify (full match), and the verified `Meowshell.sol` is identical to `src/Meowshell.sol` in this repo. |
+| Testnet | Sepolia v8 `0xFA24a9786B8eb966EED6eAf85e88016BfE1952B5`. The source is verified on Sourcify (full match), and the verified `Meowshell.sol` is identical to `contracts/src/Meowshell.sol` in this repo. |
 | Libraries | Solady (`ERC721`, `ERC2981`, `Ownable`, `SSTORE2`, `MerkleProofLib`, `SafeTransferLib`, `Base64`, `LibString`, `DynamicBufferLib`) |
-| Tests | 32 Foundry tests (contract) and 117 site tests, all passing |
+| Tests | 32 Foundry tests in `contracts/`. Website tests are not in this repository |
 | Code size | runtime 24,513 bytes, 63 bytes under the EIP-170 limit |
 
 ## What you don't have to trust (enforced by the contract)
@@ -58,9 +58,9 @@ The missions contest runs on meowshell.com (Next.js on Vercel, SQLite/Turso data
 - **Most missions are auto-approved on submit** and then spot-checked. Memes are approved by hand. An admin can approve or reject claims.
 - **Typed @handles** (no OAuth) can score at 25% without automatic account checks. The team can reject them.
 - **Wallet linking is paste-only (no signature).** Someone could paste a wallet they don't control. That only gives the spot to that wallet, but you should know there's no proof of ownership.
-- **The snapshot is built by an admin action** (rank → top 250 / next 1,111 → Merkle tree). The ranking code is public (`rankEntrants`, `splitLists`). To fully check the result, the list itself has to be published (see the recommendations below).
+- **The snapshot is built by an admin action** (rank → top 250 / next 1,111 → Merkle tree). The ranking code and the snapshot list are not in this repository. `tools/verify-proof.mjs` checks one proof against a root you already have. It does not publish the list. To fully check the result, the list itself has to be published (see the recommendations below).
 
-Site protections that exist in the code:
+Site protections on meowshell.com (that website code is not in this repository):
 
 - X OAuth 2.0 with PKCE and read-only scopes (`users.read tweet.read`). The access token is used once and not stored.
 - HMAC-signed httpOnly session cookies. `SESSION_SECRET` is required in production.
@@ -68,12 +68,12 @@ Site protections that exist in the code:
 - Mock logins and demo data are disabled when `NODE_ENV=production`.
 - Meme uploads are capped at 400 KB, and SVG uploads are rejected.
 - The site has no private key and never sends transactions. Every mint or burn is signed in your own wallet.
-- The site only uses contract addresses pinned in `src/lib/public-config.ts`. An environment variable can't point it at a different contract.
+- The website pins its contract addresses in its own config. That file is not in this repository. An environment variable on the site can't point it at a different contract.
 
 ## Known gaps (being worked on)
 
 1. No third-party audit.
-2. The full snapshot list (address + points) isn't published automatically. `/api/proofs` returns the roots and one address's proof, but not the whole list.
+2. The full snapshot list (address + points) is not in this repository, and it isn't published automatically. `/api/proofs` returns the roots and one address's proof, but not the whole list.
 3. The off-chain scoring depends on the operator's honesty and review.
 4. No mainnet deployment yet. Ownership hasn't been moved to a multisig.
 
